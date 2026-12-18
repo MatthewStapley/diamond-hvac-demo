@@ -1,3 +1,0 @@
-# Demo preview: keep out of search engines even behind Cloudflare Access.
-/*
-  X-Robots-Tag: noindex, nofollow
